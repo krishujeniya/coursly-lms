@@ -1,9 +1,9 @@
 <a id="readme-top"></a>
 
-![GitHub repo size](https://img.shields.io/github/repo-size/krishujeniya/Coursly-The_E_Learning_Platform)
-![GitHub contributors](https://img.shields.io/github/contributors/krishujeniya/Coursly-The_E_Learning_Platform)
-![GitHub stars](https://img.shields.io/github/stars/krishujeniya/Coursly-The_E_Learning_Platform?style=social)
-![GitHub forks](https://img.shields.io/github/forks/krishujeniya/Coursly-The_E_Learning_Platform?style=social)
+![GitHub repo size](https://img.shields.io/github/repo-size/krishujeniya/coursly-lms)
+![GitHub contributors](https://img.shields.io/github/contributors/krishujeniya/coursly-lms)
+![GitHub stars](https://img.shields.io/github/stars/krishujeniya/coursly-lms?style=social)
+![GitHub forks](https://img.shields.io/github/forks/krishujeniya/coursly-lms?style=social)
 
 <!-- PROJECT LOGO -->
 <br />
@@ -78,8 +78,8 @@ To get a local copy up and running, follow these steps.
 
 1. Clone the repo
    ```sh
-   git clone https://github.com/krishujeniya/Coursly-The_E_Learning_Platform.git
-   cd Coursly-The_E_Learning_Platform
+   git clone https://github.com/krishujeniya/coursly-lms.git
+   cd coursly-lms
    ```
 2. Start Docker Server
    ```sh
@@ -99,4 +99,4 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 * [PHP](https://www.php.net/)
 * [Bootstrap](https://getbootstrap.com/)
 * [Open Source Community](https://opensource.org/)
-* [Contributors](https://github.com/krishujeniya/Coursly-The_E_Learning_Platform/graphs/contributors)
+* [Contributors](https://github.com/krishujeniya/coursly-lms/graphs/contributors)
